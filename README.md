@@ -119,7 +119,7 @@ You can deploy the backend and the frontend directly from Firebase Studio. Follo
 Don't forget to deploy Cloud Functions and the Storage and Firestore configurations:
 
 ```bash
-firebase deploy --only firestore,storage,functions
+  firebase deploy --only firestore,storage,functions
 ```
 
 See [services/cloud-run](services/cloud-run) and [client/web/angular-customer-app](client/web/angular-customer-app) for more details and manual deployment steps.
